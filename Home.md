@@ -1,6 +1,6 @@
 # Welcome to the EJDF Wiki.
 
-This wiki will be used for gameplay and engine documentation. 
+This wiki will be used for gameplay, engine documentation, and everything Eagle Jump Defence Force!
 
 Engine documentation will consist of things like explanations of file formats, descriptions of how seemingly-contrived things work (and why!). 
 
