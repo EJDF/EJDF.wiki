@@ -7,6 +7,8 @@ Hitagi Archives (signature: 48 69 74 67 61 69 01) are the primary format by whic
 
 Although inside of a Hitagi archive there don't exist literal folders, files that were originally in folders (ie: images or sounds) will be closer together inside of the archive. Images will all be loaded into the archive together, same goes for sounds. This provides a (theoretical) speed improvement for loading images all at once into memory from the asset LUT as opposed to loading sounds and images intermittently.
 
+In order to generate an archive, use the `archive-generator.py` script in `scripts/`. It takes one command line argument: the directory that is being archived. This will produce an archive called [directoryname].hitagi in the proper format. 
+
 ## Meta-data Files
 Meta-data files are the `.toc` files that exist alongside every `.hitagi` archive in the game data. They store the byte-offsets for every asset in the archive.
 
