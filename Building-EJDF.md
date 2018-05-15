@@ -1,5 +1,3 @@
-# Building Eagle Jump Defense Force
-
 ## OSX
 
 1. Install SDL2.
