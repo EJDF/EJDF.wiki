@@ -10,7 +10,7 @@
 
 1. [Install MinGW](http://www.mingw.org/wiki/Install_MinGW)
 2. Install g++ on your MinGW install.
-3. [Install SDL for MinGW](https://w3.cs.jmu.edu/bernstdh/web/common/help/cpp_mingw-sdl-setup.php)
+3. [Install SDL for MinGW](http://lazyfoo.net/SDL_tutorials/lesson01/windows/mingw/index.php)
 4. Compile using `$ make win`.
 5. Run the game at `bin/ejdf.exe`.
 
