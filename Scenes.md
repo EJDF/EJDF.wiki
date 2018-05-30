@@ -25,3 +25,5 @@ Map files are a block of numbers corresponding to a given tile stored in the [re
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 ```
 The letters will be drawn in the green tile (1) and the background will be in gray (0). These are stored in the [tiles/](https://github.com/EJDF/EJDF/tree/master/res/tiles) directory.
+
+![image](https://i.imgur.com/V2t9vQk.png)
