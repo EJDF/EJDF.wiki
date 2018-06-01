@@ -27,3 +27,12 @@
 Debug builds contain all of the debug-info print statements that are excluded from production and distribution builds.
 
 To compile a debug build of EJDF, use the `ARGS` Make macro. Compile with `$ make "-D __EJDF_DEBUG" [platform]`.
+
+# Compiler Macros
+
+EJDF building contains a number of C-preprocessor macros to remove unwanted code from different versions of the game.
+
+Currently, the following compiler macros are implemented in the codebase:
+```
+__EJDF_DEBUG : Compile with debug info in the game (information logging)
+```
