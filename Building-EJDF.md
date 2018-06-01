@@ -21,3 +21,7 @@
 3. Install SDL
 4. Compile with `$ make linux`.
 5. Run the game with `$ ./bin/ejdf`.
+
+# Debug Build
+
+To compile a debug build of EJDf, use the `ARGS` Make macro. To do so, compile with `$ make "-D __EJDF_DEBUG" [platform]`.
