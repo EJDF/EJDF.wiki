@@ -26,7 +26,7 @@
 
 Debug builds contain all of the debug-info print statements that are excluded from production and distribution builds.
 
-To compile a debug build of EJDF, use the `ARGS` Make macro. Compile with `$ make "-D __EJDF_DEBUG" [platform]`.
+To compile a debug build of EJDF, use the `ARGS` Make macro. Compile with `$ make ARGS="-D __EJDF_DEBUG -g" [platform]`.
 
 # Compiler Macros
 
